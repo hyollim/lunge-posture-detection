@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv-augment/
+run/
+*.npz
+*.h5
+*.hdf5
+*.tflite
+*.pt
+*.onnx
+*.task
+.env*
+.ipynb_checkpoints/
